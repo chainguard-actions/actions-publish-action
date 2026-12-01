@@ -4,8 +4,13 @@
   "version": "v0.2.2",
   "commit_sha": "dca2315f75060c81e52b00dfc86b660107013642",
   "url": "https://github.com/actions/publish-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/actions/publish-action/v0.2.2/sha256-fda0806ad813e4eb861cdaf69930f38d3bb4e636ef8e30a38360a9d79a02c4ed.tar.gz",
+    "sha256": "fda0806ad813e4eb861cdaf69930f38d3bb4e636ef8e30a38360a9d79a02c4ed",
+    "size_bytes": 142579
+  }
 }
